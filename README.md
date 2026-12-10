@@ -53,11 +53,11 @@ CASSINI — Top 3, virtual round (Odoo × Indus Hackathon) · CoreInventory, Kri
 ### Recently pushed
 
 <!--START_SECTION:recent-->
+- **[SIH26157-Security-Analytics-Terminology-SAT-SA-](https://github.com/Maharshi-fyuf/SIH26157-Security-Analytics-Terminology-SAT-SA-)** · `JavaScript` · Dec 09, 2026
 - **[crypto-journey](https://github.com/Maharshi-fyuf/crypto-journey)** · Dec 07, 2026
 - **[happy-birthday-mamta](https://github.com/Maharshi-fyuf/happy-birthday-mamta)** · `HTML` · Nov 03, 2026
 - **[portfolio-2](https://github.com/Maharshi-fyuf/portfolio-2)** · `HTML` · Oct 23, 2026
 - **[portfolio](https://github.com/Maharshi-fyuf/portfolio)** · `HTML` · Oct 21, 2026
-- **[nebius-hackathon](https://github.com/Maharshi-fyuf/nebius-hackathon)** · Oct 18, 2026
 <!--END_SECTION:recent-->
 
 ---
