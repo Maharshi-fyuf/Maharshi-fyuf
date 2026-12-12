@@ -1,12 +1,12 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D0F12,50:1F6F5C,100:89CFF0&height=180&section=header&text=Maharshi%20Khamar&fontSize=42&fontColor=F2F3F5&animation=fadeIn&fontAlignY=40&desc=AI%20/%20Backend%20Engineer&descAlignY=58&descSize=18&descColor=89CFF0" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D0F12,50:1F6F5C,100:89CFF0&height=180&section=header&text=Maharshi%20Khamar&fontSize=42&fontColor=F2F3F5&animation=fadeIn&fontAlignY=40&desc=Developer%20/%20Cybersecurity%20Student&descAlignY=58&descSize=18&descColor=89CFF0" />
 
 <a href="https://portfolio-steel-phi-8a01txy8ms.vercel.app/">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=16&duration=2500&pause=800&color=89CFF0&center=true&vCenter=true&width=600&lines=Building+production+AI%2Fbackend+systems;4+live+deployments+%C2%B7+5+hackathons;B.Tech+Cybersecurity+%C2%B7+Indus+University" />
-  <source media="(prefers-color-scheme: light)" srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=16&duration=2500&pause=800&color=2B7BA8&center=true&vCenter=true&width=600&lines=Building+production+AI%2Fbackend+systems;4+live+deployments+%C2%B7+5+hackathons;B.Tech+Cybersecurity+%C2%B7+Indus+University" />
-  <img alt="Typing intro" src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=16&duration=2500&pause=800&color=2B7BA8&center=true&vCenter=true&width=600&lines=Building+production+AI%2Fbackend+systems;4+live+deployments+%C2%B7+5+hackathons;B.Tech+Cybersecurity+%C2%B7+Indus+University" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=16&duration=2500&pause=800&color=89CFF0&center=true&vCenter=true&width=600&lines=Building+production+AI%2Fbackend+systems;Projects+%C2%B7+hackathons;B.Tech+Cybersecurity+%C2%B7+Indus+University" />
+  <source media="(prefers-color-scheme: light)" srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=16&duration=2500&pause=800&color=2B7BA8&center=true&vCenter=true&width=600&lines=Building+production+AI%2Fbackend+systems;Projects+%C2%B7+hackathons;B.Tech+Cybersecurity+%C2%B7+Indus+University" />
+  <img alt="Typing intro" src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=16&duration=2500&pause=800&color=2B7BA8&center=true&vCenter=true&width=600&lines=Building+production+AI%2Fbackend+systems;Projects+%C2%B7+hackathons;B.Tech+Cybersecurity+%C2%B7+Indus+University" />
 </picture>
 </a>
 
@@ -19,7 +19,7 @@
 
 </div>
 
-Looking for an internship. Currently in Semester 3, B.Tech Cybersecurity at Indus University, Ahmedabad.
+B.Tech Cybersecurity student at Indus University, Ahmedabad. Open to software development internships and freelance projects.
 
 ---
 
@@ -29,7 +29,7 @@ Looking for an internship. Currently in Semester 3, B.Tech Cybersecurity at Indu
 🔭 Building    →  J.A.R.V.I.S. (offline voice assistant) · Crucible (multi-agent DevSecOps)
 🛡️ Learning    →  Bug bounty fundamentals · web app security
 🏆 Competing   →  Hackathons as team lead
-📫 Open to     →  AI / backend internships
+📫 Open to     →  Internships · software projects
 ```
 
 ---
@@ -37,9 +37,12 @@ Looking for an internship. Currently in Semester 3, B.Tech Cybersecurity at Indu
 ### Live right now
 
 - **[MacroPulse OSINT Terminal](https://macropulse-terminal-solos.vercel.app/)** — AI-powered macroeconomic & geopolitical trading intelligence. Real-time RSS ingestion → AI synthesis → market dashboard. `Next.js · Gemini API · Postgres`
-- **[AssetFlow](https://asset-flow-eosin.vercel.app/)** — Enterprise asset & resource management, built + deployed solo in an 8-hour hackathon sprint (Odoo Hackathon 2026) as team lead. `Python · PostgreSQL · JavaScript`
 - **[NagarAI](https://vibe2ship-94a7e.web.app)** — AI civic issue reporting platform (Vibe2Ship Hackathon). Gemini Vision classification, geocoding, haversine duplicate-detection. `React · TypeScript · Firebase · Gemini API`
 - **[Enchantment](https://enchantment-ten.vercel.app/)** — Personal health & study tracking PWA with real-time sync. `React · Vite · Hono · Neon Postgres`
+
+### Selected builds
+
+- **[AssetFlow code](https://github.com/Maharshi-fyuf/Asset-flow)** — Odoo Hackathon team prototype. I led architecture and backend integration in a four-person team. The repository also contains a later standalone FastAPI + SQLite implementation. The hosted demo is currently unavailable. `Python · Odoo · FastAPI`
 
 ### In progress
 
