@@ -1,8 +1,10 @@
 <div align="center">
 
+<h1>Maharshi Khamar</h1>
+
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D0F12,50:1F6F5C,100:89CFF0&height=180&section=header&text=Maharshi%20Khamar&fontSize=42&fontColor=F2F3F5&animation=fadeIn&fontAlignY=40&desc=Developer%20/%20Cybersecurity%20Student&descAlignY=58&descSize=18&descColor=89CFF0" />
 
-<a href="https://portfolio-steel-phi-8a01txy8ms.vercel.app/">
+<a href="https://maharshi.tech/">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=16&duration=2500&pause=800&color=89CFF0&center=true&vCenter=true&width=600&lines=Building+production+AI%2Fbackend+systems;Projects+%C2%B7+hackathons;B.Tech+Cybersecurity+%C2%B7+Indus+University" />
   <source media="(prefers-color-scheme: light)" srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=16&duration=2500&pause=800&color=2B7BA8&center=true&vCenter=true&width=600&lines=Building+production+AI%2Fbackend+systems;Projects+%C2%B7+hackathons;B.Tech+Cybersecurity+%C2%B7+Indus+University" />
@@ -12,14 +14,16 @@
 
 <br>
 
-<a href="https://portfolio-steel-phi-8a01txy8ms.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-1F6F5C?style=for-the-badge&logo=vercel&logoColor=F2F3F5" /></a>
+<a href="https://maharshi.tech/"><img src="https://img.shields.io/badge/Portfolio-1F6F5C?style=for-the-badge&logo=vercel&logoColor=F2F3F5" /></a>
 <a href="https://portfolio-steel-phi-8a01txy8ms.vercel.app/Maharshi_Khamar_Resume.pdf"><img src="https://img.shields.io/badge/Resume-1F6F5C?style=for-the-badge&logo=readthedocs&logoColor=F2F3F5" /></a>
 <a href="mailto:khamarmaharshi@gmail.com"><img src="https://img.shields.io/badge/Email-89CFF0?style=for-the-badge&logo=gmail&logoColor=0D0F12" /></a>
 <img src="https://komarev.com/ghpvc/?username=Maharshi-fyuf&label=Profile%20views&color=89CFF0&style=for-the-badge" />
 
 </div>
 
-B.Tech Cybersecurity student at Indus University, Ahmedabad. Open to software development internships and freelance projects.
+I’m **Maharshi Khamar**, a developer and B.Tech Cybersecurity student at Indus University in Ahmedabad, India. I build web apps, Python automation and backend APIs with a security mindset. Open to software development internships and focused freelance projects.
+
+**Official website: [maharshi.tech](https://maharshi.tech/)** · [About Maharshi Khamar](https://maharshi.tech/about/) · [Selected projects](https://maharshi.tech/#work)
 
 ---
 
