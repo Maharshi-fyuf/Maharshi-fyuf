@@ -2,13 +2,13 @@
 
 <h1>Maharshi Khamar</h1>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D0F12,50:1F6F5C,100:89CFF0&height=180&section=header&text=Maharshi%20Khamar&fontSize=42&fontColor=F2F3F5&animation=fadeIn&fontAlignY=40&desc=Developer%20/%20Cybersecurity%20Student&descAlignY=58&descSize=18&descColor=89CFF0" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D0F12,50:1F6F5C,100:89CFF0&height=180&section=header&text=Maharshi%20Khamar&fontSize=42&fontColor=F2F3F5&animation=fadeIn&fontAlignY=40&desc=Software%20Developer&descAlignY=58&descSize=18&descColor=89CFF0" />
 
 <a href="https://maharshi.tech/">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=16&duration=2500&pause=800&color=89CFF0&center=true&vCenter=true&width=600&lines=Building+production+AI%2Fbackend+systems;Projects+%C2%B7+hackathons;B.Tech+Cybersecurity+%C2%B7+Indus+University" />
-  <source media="(prefers-color-scheme: light)" srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=16&duration=2500&pause=800&color=2B7BA8&center=true&vCenter=true&width=600&lines=Building+production+AI%2Fbackend+systems;Projects+%C2%B7+hackathons;B.Tech+Cybersecurity+%C2%B7+Indus+University" />
-  <img alt="Typing intro" src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=16&duration=2500&pause=800&color=2B7BA8&center=true&vCenter=true&width=600&lines=Building+production+AI%2Fbackend+systems;Projects+%C2%B7+hackathons;B.Tech+Cybersecurity+%C2%B7+Indus+University" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=16&duration=2500&pause=800&color=89CFF0&center=true&vCenter=true&width=600&lines=Security+analytics+%C2%B7+intelligent+automation;Backend+systems+%C2%B7+real+project+work;SAT-SA+%C2%B7+Multi-Camera+ANPR+%C2%B7+AssetFlow" />
+  <source media="(prefers-color-scheme: light)" srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=16&duration=2500&pause=800&color=2B7BA8&center=true&vCenter=true&width=600&lines=Security+analytics+%C2%B7+intelligent+automation;Backend+systems+%C2%B7+real+project+work;SAT-SA+%C2%B7+Multi-Camera+ANPR+%C2%B7+AssetFlow" />
+  <img alt="Typing intro" src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=16&duration=2500&pause=800&color=2B7BA8&center=true&vCenter=true&width=600&lines=Security+analytics+%C2%B7+intelligent+automation;Backend+systems+%C2%B7+real+project+work;SAT-SA+%C2%B7+Multi-Camera+ANPR+%C2%B7+AssetFlow" />
 </picture>
 </a>
 
@@ -21,7 +21,10 @@
 
 </div>
 
-I’m **Maharshi Khamar**, a developer and B.Tech Cybersecurity student at Indus University in Ahmedabad, India. I build web apps, Python automation and backend APIs with a security mindset. Open to software development internships and focused freelance projects.
+**Maharshi Khamar — Software Developer**  
+*Building security analytics, intelligent automation and backend systems.*
+
+Creator of SAT-SA and Multi-Camera ANPR; architecture and backend lead on the AssetFlow team project. Based in Ahmedabad, studying cybersecurity at Indus University. Open to software development internships and focused freelance projects.
 
 **Official website: [maharshi.tech](https://maharshi.tech/)** · [About Maharshi Khamar](https://maharshi.tech/about/) · [Selected projects](https://maharshi.tech/#work)
 
@@ -46,7 +49,9 @@ I’m **Maharshi Khamar**, a developer and B.Tech Cybersecurity student at Indus
 
 ### Selected builds
 
-- **[AssetFlow code](https://github.com/Maharshi-fyuf/Asset-flow)** — Odoo Hackathon team prototype. I led architecture and backend integration in a four-person team. The repository also contains a later standalone FastAPI + SQLite implementation. The hosted demo is currently unavailable. `Python · Odoo · FastAPI`
+- **[SAT-SA](https://maharshi.tech/projects/satsa/)** — A security analytics prototype that turns SOC evidence into explainable findings, helping reviewers identify operational gaps and prioritize improvements. [Source](https://github.com/Maharshi-fyuf/SIH26157-Security-Analytics-Terminology-SAT-SA-)
+- **[Multi-Camera ANPR](https://maharshi.tech/projects/anpr/)** — A computer vision project connecting vehicle tracking, number plate recognition and cross-camera trajectories to assemble evidence for human review. [Source](https://github.com/Maharshi-fyuf/SIH26127-AI-Engine-Multi-Camera-ANPR)
+- **[AssetFlow](https://maharshi.tech/projects/assetflow/)** — A team-built asset management system connecting ownership, bookings, maintenance and audit history in one workflow. I led system architecture and backend integration in a four-person Odoo hackathon team. The repository also contains a later standalone FastAPI + SQLite implementation. The hosted demo is currently unavailable. [Source](https://github.com/Maharshi-fyuf/Asset-flow)
 
 ### In progress
 
