@@ -63,11 +63,11 @@ Selected hackathon projects: CASSINI (Top 3 in a virtual round), Core Inventory,
 ### Recently pushed
 
 <!--START_SECTION:recent-->
-- **[SIH26157-Security-Analytics-Terminology-SAT-SA-](https://github.com/Maharshi-fyuf/SIH26157-Security-Analytics-Terminology-SAT-SA-)** · `JavaScript` · Dec 16, 2026
-- **[crypto-journey](https://github.com/Maharshi-fyuf/crypto-journey)** · Dec 07, 2026
-- **[happy-birthday-mamta](https://github.com/Maharshi-fyuf/happy-birthday-mamta)** · `HTML` · Nov 03, 2026
-- **[portfolio-2](https://github.com/Maharshi-fyuf/portfolio-2)** · `HTML` · Oct 23, 2026
-- **[portfolio](https://github.com/Maharshi-fyuf/portfolio)** · `HTML` · Oct 21, 2026
+- **[portfolio](https://github.com/Maharshi-fyuf/portfolio)** · `HTML` · Dec 21, 2026
+- **[Asset-flow](https://github.com/Maharshi-fyuf/Asset-flow)** — A oodo hackathon project for virtual round · `Python` · Dec 21, 2026
+- **[drip-store](https://github.com/Maharshi-fyuf/drip-store)** · `TypeScript` · Dec 21, 2026
+- **[cyber-focus-coach](https://github.com/Maharshi-fyuf/cyber-focus-coach)** · `JavaScript` · Dec 21, 2026
+- **[Student-s-work-scheduler](https://github.com/Maharshi-fyuf/Student-s-work-scheduler)** — A system which helps students filter out emails give them a deadline reminder and helps summarising the work when connected to local or IDE oriented Ai · `Python` · Dec 21, 2026
 <!--END_SECTION:recent-->
 
 ---
