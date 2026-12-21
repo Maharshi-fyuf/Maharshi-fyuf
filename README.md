@@ -2,7 +2,7 @@
 
 <h1>Maharshi Khamar</h1>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D0F12,50:1F6F5C,100:89CFF0&height=180&section=header&text=Maharshi%20Khamar&fontSize=42&fontColor=F2F3F5&animation=fadeIn&fontAlignY=40&desc=Software%20Developer&descAlignY=58&descSize=18&descColor=89CFF0" />
+<img alt="" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D0F12,50:1F6F5C,100:89CFF0&height=180&section=header&text=Maharshi%20Khamar&fontSize=42&fontColor=F2F3F5&animation=fadeIn&fontAlignY=40&desc=Software%20Developer&descAlignY=58&descSize=18&descColor=89CFF0" />
 
 <a href="https://maharshi.tech/">
 <picture>
@@ -14,9 +14,9 @@
 
 <br>
 
-<a href="https://maharshi.tech/"><img src="https://img.shields.io/badge/Portfolio-1F6F5C?style=for-the-badge&logo=vercel&logoColor=F2F3F5" /></a>
-<a href="mailto:khamarmaharshi@gmail.com"><img src="https://img.shields.io/badge/Email-89CFF0?style=for-the-badge&logo=gmail&logoColor=0D0F12" /></a>
-<img src="https://komarev.com/ghpvc/?username=Maharshi-fyuf&label=Profile%20views&color=89CFF0&style=for-the-badge" />
+<a href="https://maharshi.tech/"><img alt="Portfolio website" src="https://img.shields.io/badge/Portfolio-1F6F5C?style=for-the-badge&logo=vercel&logoColor=F2F3F5" /></a>
+<a href="mailto:khamarmaharshi@gmail.com"><img alt="Email Maharshi Khamar" src="https://img.shields.io/badge/Email-89CFF0?style=for-the-badge&logo=gmail&logoColor=0D0F12" /></a>
+<img alt="Profile view count" src="https://komarev.com/ghpvc/?username=Maharshi-fyuf&label=Profile%20views&color=89CFF0&style=for-the-badge" />
 
 </div>
 
@@ -139,4 +139,4 @@ Selected hackathon projects: CASSINI (Top 3 in a virtual round), Core Inventory,
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:89CFF0,50:1F6F5C,100:0D0F12&height=100&section=footer" />
+<img alt="" src="https://capsule-render.vercel.app/api?type=waving&color=0:89CFF0,50:1F6F5C,100:0D0F12&height=100&section=footer" />
