@@ -15,7 +15,6 @@
 <br>
 
 <a href="https://maharshi.tech/"><img src="https://img.shields.io/badge/Portfolio-1F6F5C?style=for-the-badge&logo=vercel&logoColor=F2F3F5" /></a>
-<a href="https://portfolio-steel-phi-8a01txy8ms.vercel.app/Maharshi_Khamar_Resume.pdf"><img src="https://img.shields.io/badge/Resume-1F6F5C?style=for-the-badge&logo=readthedocs&logoColor=F2F3F5" /></a>
 <a href="mailto:khamarmaharshi@gmail.com"><img src="https://img.shields.io/badge/Email-89CFF0?style=for-the-badge&logo=gmail&logoColor=0D0F12" /></a>
 <img src="https://komarev.com/ghpvc/?username=Maharshi-fyuf&label=Profile%20views&color=89CFF0&style=for-the-badge" />
 
@@ -41,17 +40,16 @@ Creator of SAT-SA and Multi-Camera ANPR; architecture and backend lead on the As
 
 ---
 
-### Live right now
-
-- **[MacroPulse OSINT Terminal](https://macropulse-terminal-solos.vercel.app/)** — AI-powered macroeconomic & geopolitical trading intelligence. Real-time RSS ingestion → AI synthesis → market dashboard. `Next.js · Gemini API · Postgres`
-- **[NagarAI](https://vibe2ship-94a7e.web.app)** — AI civic issue reporting platform (Vibe2Ship Hackathon). Gemini Vision classification, geocoding, haversine duplicate-detection. `React · TypeScript · Firebase · Gemini API`
-- **[Enchantment](https://enchantment-ten.vercel.app/)** — Personal health & study tracking PWA with real-time sync. `React · Vite · Hono · Neon Postgres`
-
 ### Selected builds
 
-- **[SAT-SA](https://maharshi.tech/projects/satsa/)** — A security analytics prototype that turns SOC evidence into explainable findings, helping reviewers identify operational gaps and prioritize improvements. [Source](https://github.com/Maharshi-fyuf/SIH26157-Security-Analytics-Terminology-SAT-SA-)
-- **[Multi-Camera ANPR](https://maharshi.tech/projects/anpr/)** — A computer vision project connecting vehicle tracking, number plate recognition and cross-camera trajectories to assemble evidence for human review. [Source](https://github.com/Maharshi-fyuf/SIH26127-AI-Engine-Multi-Camera-ANPR)
-- **[AssetFlow](https://maharshi.tech/projects/assetflow/)** — A team-built asset management system connecting ownership, bookings, maintenance and audit history in one workflow. I led system architecture and backend integration in a four-person Odoo hackathon team. The repository also contains a later standalone FastAPI + SQLite implementation. The hosted demo is currently unavailable. [Source](https://github.com/Maharshi-fyuf/Asset-flow)
+- **[SAT-SA](https://maharshi.tech/projects/satsa/)** — A security analytics prototype that turns SOC evidence into explainable findings, helping reviewers identify operational gaps and prioritize improvements. Demo data exercises the broader pipeline; the current upload endpoint accepts alert records. [Source](https://github.com/Maharshi-fyuf/SIH26157-Security-Analytics-Terminology-SAT-SA-)
+- **[Multi-Camera ANPR](https://maharshi.tech/projects/anpr/)** — A computer vision project connecting vehicle tracking, number plate recognition and cross-camera trajectories to assemble evidence for human review. It is a prototype; specialist detectors require compatible model weights, and enforcement integration is not live. [Source](https://github.com/Maharshi-fyuf/SIH26127-AI-Engine-Multi-Camera-ANPR)
+- **[AssetFlow](https://maharshi.tech/projects/assetflow/)** — A team-built asset management system connecting ownership, bookings, maintenance and audit history in one workflow. I led system architecture and backend integration in a four-person Odoo hackathon team. The linked repository is the Odoo 18 hackathon prototype; its calendar-based booking flow rejects overlapping confirmed reservations for the same asset. [Source](https://github.com/Maharshi-fyuf/Asset-flow)
+
+### More projects
+
+- **[MacroPulse OSINT Terminal](https://macropulse-terminal-solos.vercel.app/)** — AI-powered macroeconomic & geopolitical trading intelligence. Real-time RSS ingestion → AI synthesis → market dashboard. `Next.js · Gemini API · Postgres`
+- **[Enchantment](https://enchantment-ten.vercel.app/)** — Personal health & study tracking PWA with real-time sync. `React · Vite · Hono · Neon Postgres`
 
 ### In progress
 
@@ -60,7 +58,7 @@ Creator of SAT-SA and Multi-Camera ANPR; architecture and backend lead on the As
 
 ### Hackathons & achievements
 
-CASSINI — Top 3, virtual round (Odoo × Indus Hackathon) · CoreInventory, KrishiDrishti AI, Prism — built & submitted, results pending
+Selected hackathon projects: CASSINI (Top 3 in a virtual round), Core Inventory, KrishiDrishti AI, and Prism.
 
 ### Recently pushed
 
