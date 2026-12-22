@@ -63,11 +63,11 @@ Selected hackathon projects: CASSINI (Top 3 in a virtual round), Core Inventory,
 ### Recently pushed
 
 <!--START_SECTION:recent-->
+- **[Lettice-lab](https://github.com/Maharshi-fyuf/Lettice-lab)** · `Python` · Dec 22, 2026
+- **[chess-free-review](https://github.com/Maharshi-fyuf/chess-free-review)** — This app specifically designed to give you chess review which is just as good as chess.com completly free · `Python` · Dec 22, 2026
 - **[portfolio](https://github.com/Maharshi-fyuf/portfolio)** · `HTML` · Dec 21, 2026
 - **[Asset-flow](https://github.com/Maharshi-fyuf/Asset-flow)** — A oodo hackathon project for virtual round · `Python` · Dec 21, 2026
 - **[drip-store](https://github.com/Maharshi-fyuf/drip-store)** · `TypeScript` · Dec 21, 2026
-- **[cyber-focus-coach](https://github.com/Maharshi-fyuf/cyber-focus-coach)** · `JavaScript` · Dec 21, 2026
-- **[Student-s-work-scheduler](https://github.com/Maharshi-fyuf/Student-s-work-scheduler)** — A system which helps students filter out emails give them a deadline reminder and helps summarising the work when connected to local or IDE oriented Ai · `Python` · Dec 21, 2026
 <!--END_SECTION:recent-->
 
 ---
