@@ -63,11 +63,11 @@ Selected hackathon projects: CASSINI (Top 3 in a virtual round), Core Inventory,
 ### Recently pushed
 
 <!--START_SECTION:recent-->
-- **[Lettice-lab](https://github.com/Maharshi-fyuf/Lettice-lab)** · `Python` · Dec 22, 2026
+- **[macropulse-osint](https://github.com/Maharshi-fyuf/macropulse-osint)** — An AI-powered OSINT dashboard that synthesizes real-time geopolitical news into actionable macro-economic trading perspectives for commodities, forex, and equities. · `TypeScript` · Dec 25, 2026
+- **[SIH26157-Security-Analytics-Terminology-SAT-SA-](https://github.com/Maharshi-fyuf/SIH26157-Security-Analytics-Terminology-SAT-SA-)** · `Python` · Dec 25, 2026
+- **[app-inventory](https://github.com/Maharshi-fyuf/app-inventory)** — A full-stack Inventory Management System with OTP auth, live stock tracking, receipts & delivery workflows · `HTML` · Dec 25, 2026
+- **[Lettice-lab](https://github.com/Maharshi-fyuf/Lettice-lab)** · `Python` · Dec 25, 2026
 - **[chess-free-review](https://github.com/Maharshi-fyuf/chess-free-review)** — This app specifically designed to give you chess review which is just as good as chess.com completly free · `Python` · Dec 22, 2026
-- **[portfolio](https://github.com/Maharshi-fyuf/portfolio)** · `HTML` · Dec 21, 2026
-- **[Asset-flow](https://github.com/Maharshi-fyuf/Asset-flow)** — A oodo hackathon project for virtual round · `Python` · Dec 21, 2026
-- **[drip-store](https://github.com/Maharshi-fyuf/drip-store)** · `TypeScript` · Dec 21, 2026
 <!--END_SECTION:recent-->
 
 ---
