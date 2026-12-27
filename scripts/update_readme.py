@@ -39,9 +39,12 @@ def build_section():
     )
     lines = []
     for repo in repos:
-        if repo["fork"] or repo["archived"] or repo["name"].lower() == USER.lower():
+        if (repo.get("private", True) is not False or repo.get("fork") or repo.get("archived")
+                or repo.get("name", "").lower() == USER.lower()):
             continue
-        desc = (repo.get("description") or "").strip()
+        desc = " ".join((repo.get("description") or "").split())
+        # Treat repo descriptions as plain text, not executable README markup.
+        desc = re.sub(r"([\\`*_{}\[\]<>#|!~])", r"\\\1", desc)
         lang = repo.get("language")
         pushed = datetime.strptime(repo["pushed_at"], "%Y-%m-%dT%H:%M:%SZ")
         parts = [f"**[{repo['name']}]({repo['html_url']})**"]
